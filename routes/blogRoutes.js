@@ -1,0 +1,11 @@
+const router = require('express').Router();
+const c = require('../controllers/blogController');
+const upload = require('../config/upload');
+const { requireAuth } = require('../middleware/auth');
+router.get('/', requireAuth, c.list);
+router.get('/new', requireAuth, c.newForm);
+router.post('/', requireAuth, upload.single('image'), c.create);
+router.get('/:id', requireAuth, c.show);
+router.post('/:id/comments', requireAuth, c.comment);
+router.delete('/:id', requireAuth, c.delete);
+module.exports = router;

@@ -1,0 +1,11 @@
+<%- include('../partials/layout-start',{user}) %>
+<div class='d-flex justify-content-between mb-3'><h2>Blog Engine</h2><a href='/blogs/new' class='btn btn-success'>New Post</a></div>
+<div class='row g-3' id='blogGrid'>
+  <% blogs.forEach(b=>{ %>
+  <div class='col-md-4 blog-card' data-id='<%= b._id %>'><article class='p-3 rounded-4 bg-white h-100 overflow-hidden'>
+    <div class='thumb-wrap'><img class='thumb' src='<%= b.image || "https://picsum.photos/400/250" %>'></div>
+    <h5><a href='/blogs/<%= b._id %>'><%= b.title %></a></h5><p><%= b.content.slice(0,100) %></p>
+    <form action='/blogs/<%= b._id %>?_method=DELETE' method='post' class='delete-form'><button class='btn btn-sm btn-danger'>Delete</button></form>
+  </article></div><% }) %>
+</div>
+<%- include('../partials/layout-end') %>

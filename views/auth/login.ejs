@@ -1,0 +1,13 @@
+<%- include('../partials/layout-start',{user:null}) %>
+<div class='auth-split position-relative overflow-hidden rounded-4 p-4'>
+  <svg class='liquid' viewBox='0 0 500 200'><path id='liquidPath' d='M0,120 C140,50 360,180 500,110 L500,0 L0,0 Z'></path></svg>
+  <h2><%= mode==='signup'?'Create Account':'Login' %></h2>
+  <form action='/<%= mode==='signup'?'signup':'login' %>' method='post'>
+    <% if(mode==='signup'){ %><input class='bio' name='name' placeholder='Name' required><% } %>
+    <input class='bio' name='email' placeholder='Email' required>
+    <input class='bio' id='password' name='password' type='password' placeholder='Password' required>
+    <svg width='260' height='40'><path id='strengthPath' d='M5 30 Q40 5 75 30 T145 30 T220 30' stroke='crimson' fill='none' stroke-width='4'/></svg>
+    <button class='btn btn-primary'>Continue</button>
+  </form>
+</div>
+<%- include('../partials/layout-end') %>

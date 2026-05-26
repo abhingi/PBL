@@ -1,0 +1,8 @@
+<%- include('../partials/layout-start',{user}) %>
+<header class='parallax rounded-4 mb-3' style='background-image:url(<%= blog.image || "https://picsum.photos/1000/350" %>)'></header>
+<h2><%= blog.title %></h2><p><%= blog.content %></p>
+<form method='post' action='/blogs/<%= blog._id %>/comments'><input class='form-control' name='text' placeholder='Comment'><button class='btn btn-primary mt-2'>Add</button></form>
+<div class='mt-3'>
+<% comments.forEach(c=>{ %><div class='comment-node p-2 border rounded mb-2'><strong><%= c.user.name %>:</strong> <%= c.text %></div><% }) %>
+</div>
+<%- include('../partials/layout-end') %>

@@ -1,0 +1,6 @@
+<%- include('../partials/layout-start',{user}) %>
+<h2>Profile Dashboard</h2>
+<div class='row g-3'><div class='col-md-4 metric' data-target='<%= blogs %>'>0<br>Blogs</div><div class='col-md-4 metric' data-target='<%= comments %>'>0<br>Comments</div><div class='col-md-4 metric' data-target='<%= streak %>'>0<br>Streak</div></div>
+<div class='ring mt-4' data-progress='70'><svg viewBox='0 0 120 120'><circle cx='60' cy='60' r='52'/><circle id='ringProgress' cx='60' cy='60' r='52'/></svg></div>
+<button id='exportBtn' class='btn btn-warning'>Export Profile Data</button>
+<%- include('../partials/layout-end') %>
