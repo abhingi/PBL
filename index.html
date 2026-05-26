@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FIT-X-STETICS | Fullstack Fitness & Blogging Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="bg-canvas"></canvas>
+    <header class="site-header glass reveal">
+      <div>
+        <p class="eyebrow">B.Tech CSE · Project Proposal</p>
+        <h1>FIT-X-STETICS</h1>
+        <p class="sub">Personalized Fitness Guidance + Blogging Platform (MERN-style fullstack)</p>
+      </div>
+      <a class="btn" href="#ai">Try AI Assistant</a>
+    </header>
+
+    <main>
+      <section class="card reveal">
+        <h2>Project Abstract</h2>
+        <p>
+          FIT-X-STETICS is a full-stack web app built with Node.js, Express, MongoDB, and EJS. It combines
+          personalized fitness experiences with blogging: secure authentication, profile management, image uploads,
+          comments, and responsive UX.
+        </p>
+      </section>
+
+      <section class="grid-2">
+        <article class="card reveal">
+          <h3>Architecture</h3>
+          <ul>
+            <li>MVC structure for scalability and maintainability</li>
+            <li>Express routes + middleware + JWT + cookies</li>
+            <li>MongoDB + Mongoose for users/blogs/comments</li>
+            <li>Multer for image upload workflows</li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <h3>Key Deliverables</h3>
+          <ul>
+            <li>Authentication module</li>
+            <li>Blog CRUD + comments</li>
+            <li>User profile & “My Blogs” dashboard</li>
+            <li>Fitness module integration</li>
+            <li>Responsive frontend interface</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="card reveal">
+        <h2>Progress Dashboard</h2>
+        <div class="meter-wrap">
+          <div class="meter-label"><span>Project Completion</span><strong id="progress-num">95%</strong></div>
+          <div class="meter"><div id="meter-fill"></div></div>
+        </div>
+        <div class="chips">
+          <span>✅ Auth</span><span>✅ Blog CRUD</span><span>✅ Comments</span><span>✅ Image Upload</span>
+          <span>✅ Profile Mgmt</span><span>⏳ Security Optimization</span><span>⏳ Deployment</span>
+        </div>
+      </section>
+
+      <section class="card reveal" id="ai">
+        <h2>AI Study Assistant</h2>
+        <p>Ask anything about this project. The assistant summarizes architecture, modules, and pending work.</p>
+        <div class="chat">
+          <div id="chat-log" class="chat-log"></div>
+          <form id="chat-form">
+            <input id="chat-input" placeholder="Example: What modules are still in progress?" required />
+            <button class="btn" type="submit">Ask AI</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
