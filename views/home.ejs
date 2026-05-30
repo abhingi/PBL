@@ -1,0 +1,8 @@
+<%- include('partials/layout-start',{user}) %>
+<section class='hero p-5 rounded-4 mb-4'><h1 id='scramble' class='display-5'>Welcome <%= user ? user.name : "Athlete" %></h1><p>High-interaction fullstack platform.</p></section>
+<div class='row g-3'>
+  <div class='col-md-4 card3d'><div class='p-3 bg-light rounded'>Read</div></div>
+  <div class='col-md-4 card3d'><div class='p-3 bg-light rounded'>Write</div></div>
+  <div class='col-md-4 card3d'><div class='p-3 bg-light rounded'>Flex</div></div>
+</div>
+<%- include('partials/layout-end') %>

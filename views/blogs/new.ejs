@@ -1,0 +1,9 @@
+<%- include('../partials/layout-start',{user}) %>
+<h2>Create Blog</h2>
+<form action='/blogs' method='post' enctype='multipart/form-data' class='drawer'>
+<input class='form-control mb-2' name='title' placeholder='Title'>
+<textarea class='form-control mb-2' name='content' placeholder='Content'></textarea>
+<div id='dropzone' class='dropzone mb-2'>Drop image<input type='file' name='image' class='form-control'></div>
+<button class='btn btn-primary'>Publish</button>
+</form>
+<%- include('../partials/layout-end') %>

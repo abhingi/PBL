@@ -1,0 +1,11 @@
+body{background:#0f1325;color:#e9efff}.hero{background:linear-gradient(120deg,#1f2c59,#0f4f80)}
+.card3d>div,.blog-card article{transition:.3s;transform-style:preserve-3d}
+.auth-split{background:#131c38}.liquid{position:absolute;inset:0;opacity:.2}#liquidPath{fill:#5eead4}
+.bio{display:block;width:100%;margin:.5rem 0;padding:.6rem;background:#fff;border:2px solid #6ea8fe;border-radius:.6rem}
+.dropzone{border:2px dashed #8ab4ff;padding:1rem;border-radius:.6rem;animation:breathe 2s infinite}
+@keyframes breathe{50%{transform:scale(1.03)}}
+.thumb-wrap{overflow:hidden;border-radius:12px}.thumb{width:100%;height:180px;object-fit:cover;transition:.3s}.thumb-wrap:hover .thumb{transform:scale(1.12)}
+.parallax{height:280px;background-size:cover;background-position:center}
+.metric{background:#1f2f58;padding:1rem;border-radius:12px;text-align:center;font-size:2rem}
+.ring svg{width:140px} .ring circle{fill:none;stroke:#334;stroke-width:8} #ringProgress{stroke:#5eead4;stroke-dasharray:327;stroke-dashoffset:327}
+.timer-wave{background:#1b2e5a;padding:2rem;font-size:2rem;text-align:center}
